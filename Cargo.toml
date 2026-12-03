@@ -1,0 +1,3 @@
+[workspace]
+resolver = "2"
+members = ["crates/bolt-core", "crates/bolt-py"]
